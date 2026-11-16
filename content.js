@@ -6,7 +6,7 @@
 //   [text](https://link)        link; outside links open in a new tab
 //   ![Yicheng Chen](photo.jpg)  the photo, with its description for screen readers
 //   a paper:                    ### title
-//                               lines such as "with Coauthor Name" or "Revise and Resubmit, Journal"
+//                               lines such as "with [Coauthor Name](https://…)" or "Revise and Resubmit, Journal"
 //                               a line of links, always in this order: [Journal](link) once published, [Paper](link) (the latest
 //                               version), [SSRN](link), then any [Appendix](link) [Slides](link) [Code](link); Abstract comes first by itself
 //                               a line starting with > holds the abstract (optional; without it there is no Abstract button)
@@ -48,10 +48,10 @@ I hold an M.A. in Economics from the University of Chicago and a B.S. in Economi
 ## Work in Progress
 
 ### The Value of Local Public Investment: Evidence from Tax and Bond Referenda
-with Nhan Ngo
+with [Nhan Ngo](https://www.bu.edu/ciss/profile/nhan-ngo/)
 
 ### The Costs of Service: Short- and Long-Term Effects of WWII Injuries
-with Michael Briskin and Vasudha Ramakrishna
+with [Michael Briskin](https://mbbriskin.github.io/) and [Vasudha Ramakrishna](https://vasudharamakrishna.github.io/)
 > Limited data on wartime experience makes it hard to estimate the costs of battle injuries on veteran outcomes. We construct a new dataset of U.S. Army hospital admissions during World War II linked to the census and death records, to estimate these costs. We find that battle-injured veterans were less likely to be employed or gain education after the war. Those with more severe injuries or mental illness saw greater labor market penalties. Battle-injured men were more likely to get married but to women who were less educated and less likely to work. They experienced a quarter of a year loss in life, and lived in poorer neighborhoods at death.
 
 ### Partisan Sorting in American Governments

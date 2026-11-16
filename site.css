@@ -90,6 +90,9 @@ section{scroll-margin-top:var(--L)}
 .paper:last-child{margin-bottom:0}
 .paper h3{color:var(--text);font-family:var(--hfont);font-size:var(--fs);font-weight:600;line-height:var(--lh);margin:0}
 .paper .meta{color:var(--muted);font-family:var(--sfont);font-size:var(--sm);line-height:var(--slh);margin:var(--m0) 0 0}
+/* an author name keeps the text gray; the line under it appears only under the pointer. Navy stays on the buttons */
+.paper .meta a{color:var(--text);text-decoration-color:transparent}
+.paper .meta a:hover,.paper .meta a:focus-visible{text-decoration-color:currentColor}
 /* paper links: one style for every link of a paper (a journal, Paper, SSRN, slides) and for the Abstract switch, which shows + or − */
 .paper .btns{display:flex;flex-wrap:wrap;align-items:center;gap:var(--q);margin-top:var(--m0)}
 .paper .btns a,.paper .btns button{font:inherit;font-family:var(--sfont);font-size:calc(var(--sm)*.9);line-height:1.2;color:var(--link);background:none;border:0;padding:0;
