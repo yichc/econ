@@ -52,7 +52,8 @@ with [Nhan Ngo](https://www.bu.edu/ciss/profile/nhan-ngo/)
 
 ### The Costs of Service: Short- and Long-Term Effects of WWII Injuries
 with [Michael Briskin](https://mbbriskin.github.io/) and [Vasudha Ramakrishna](https://vasudharamakrishna.github.io/)
-> Limited data on wartime experience makes it hard to estimate the costs of battle injuries on veteran outcomes. We construct a new dataset of U.S. Army hospital admissions during World War II linked to the census and death records, to estimate these costs. We find that battle-injured veterans were less likely to be employed or gain education after the war. Those with more severe injuries or mental illness saw greater labor market penalties. Battle-injured men were more likely to get married but to women who were less educated and less likely to work. They experienced a quarter of a year loss in life, and lived in poorer neighborhoods at death.
+[Paper](https://www.dropbox.com/scl/fi/aow4fy8l1pxfcr7hui9bv/WWIIInjuries.pdf?rlkey=au3pgg9ru5rslieom7b6d8k7s&st=uaeu07gb&dl=0)
+> Limited data on wartime experience make it hard to estimate the costs of battle injuries on veteran outcomes. We construct a new dataset of U.S. Army hospital admissions during World War II linked to the census and death records, to estimate these costs. We find that battle-injured veterans were less likely to be employed or gain education after the war. Those with more severe injuries or mental illness saw greater labor market penalties. Battle-injured men were more likely to get married, but to women who were less educated and less likely to work. They experienced a quarter of a year loss in life, and lived in poorer neighborhoods at death.
 
 ### Partisan Sorting in American Governments
 
